@@ -1,64 +1,49 @@
-<h1 align="center">Hi there, I'm Aditya Atre 👋</h1>
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=6E56CF&center=true&vCenter=true&width=435&lines=Developer;JavaScript+%7C+Next+%7C+Node.js;Always+learning+new+things" alt="Typing SVG" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+  <img alt="A request enters a rate-limiting gateway, fans out to three services and reaches two databases." src="assets/header-light.svg" width="100%">
+</picture>
 
-About Me
+# Aditya Atre
 
-🔭 I'm currently working on building modern web applications
-🌱 I'm constantly learning and exploring new technologies
-💬 Ask me about JavaScript, React, and web development
-⚡ Fun fact: I enjoy solving algorithmic problems in my free time
+Backend and systems engineer in the making. Final-year CS undergrad at PCCOE Pune, moving from web development toward services, databases and infrastructure.
 
-🛠️ Tech Stack
-<p align="center">
-  <!-- Languages -->
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  </a>
-  <a href="https://www.typescriptlang.org/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
-  </a>
-  <a href="https://devdocs.io/cpp/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
-  </a>
-  <a href="https://www.python.org" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  </a>
-  <!-- Frontend -->
-  <a href="https://react.dev/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="react" width="40" height="40"/>
-  </a>
-  <a href="https://nextjs.org/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="nextjs" width="40" height="40"/>
-  </a>
-  <a href="https://ui.shadcn.com/" target="_blank">
-    <img src="https://avatars.githubusercontent.com/u/139895814?s=200&v=4" alt="shadcn" width="40" height="40"/>
-  </a>
-  <!-- Backend -->
-  <a href="https://nodejs.org/docs/latest/api/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="nodejs" width="40" height="40"/>
-  </a>
-  <a href="https://expressjs.com/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="express" width="40" height="40"/>
-  </a>
-  <!-- Database -->
-  <a href="https://www.mongodb.com/docs/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="mongodb" width="40" height="40"/>
-  </a>
-  <a href="https://www.postgresql.org/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="postgresql" width="40" height="40"/>
-  </a>
-  <!-- Deployment -->
-  <a href="https://vercel.com/" target="_blank">
-    <img src="https://assets.vercel.com/image/upload/v1607554385/repositories/vercel/logo.png" alt="vercel" width="40" height="40"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="git" width="40" height="40"/>
-  </a>
-</p>
-📈 Contribution Graph
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=adityaatre26&theme=tokyo-night" alt="Activity Graph" />
-</div>
+## now
 
+- **Engineering intern, [Assent](https://www.assent.com)** (Dec 2025 to present)
+  - Migrated and delivered 2 major production services with zero downtime.
+  - Found and fixed a rare database timing bug (about 1 in 65,000 requests) with locking, which stopped failed submissions for 70,000+ supplier organizations.
+  - Built a Go CLI that gives AI coding agents structured context from codebases and database schemas, designed for low token use.
+- **Building a token-bucket rate limiter** in Go with Redis, Prometheus metrics and k6 load tests. In progress, the repo is not public yet.
+- **DevOps Lead, GDGC PCCOE** (Sep to Dec 2025): designed and led a 3-day cloud and DevOps workshop.
+
+## selected work
+
+- **[Conduit](https://github.com/adityaatre26/Conduit)** · built<br>
+  Messy supplier CSVs drift away from the warehouse schema. An LLM proposes the transform, but deterministic rules decide whether it runs and a human approves anything risky.<br>
+  Python / FastAPI / PostgreSQL / Next.js
+- **[Cloud-Based API Optimization Service](https://github.com/adityaatre26/Cron-jobs)** · shipped<br>
+  A slow upstream made every API call slow. Pre-fetching the data on a cron schedule and serving it from a container cut latency from 400ms to under 50ms (about 8x).<br>
+  Node.js / Express / Docker / AWS EC2 / GitHub Actions
+- **[Real-Time Object Detection](https://github.com/adityaatre26/Object-Detection-WebRTC)** · shipped · [live demo](https://object-detection-webrtc.onrender.com/viewer)<br>
+  Streams a phone camera to a browser with live detection boxes. 57.8ms end-to-end latency, with 40% less compute from frame sampling and throttling.<br>
+  WebRTC / TensorFlow.js / MediaPipe / Node.js
+- **[Nginx load-balancing lab](https://github.com/adityaatre26/Nginx-stuff)** · built<br>
+  See load balancing actually happen: Nginx upstreams round-robin across containerized Node servers.<br>
+  Nginx / Docker Compose / Node.js
+
+More, including the ones still in design, on the [portfolio](https://aditrere.vercel.app).
+
+## stack
+
+- **Languages:** Go, Python, TypeScript, JavaScript, SQL, C++
+- **Backend:** Microservices, REST APIs, PostgreSQL, Redis, Concurrency, Service migration
+- **Infra and tools:** AWS (EC2), Docker, GitHub Actions (CI/CD), Linux, Prometheus, k6, Git
+- **AI:** AI coding agents, MCP, token optimization
+
+## links
+
+- Portfolio: [aditrere.vercel.app](https://aditrere.vercel.app)
+- LinkedIn: [aditya-atre](https://www.linkedin.com/in/aditya-atre-170978291/)
+- Email: [aditya.atre26@gmail.com](mailto:aditya.atre26@gmail.com)
+- Resume: [PDF](https://aditrere.vercel.app/Aditya_Atre_Resume.pdf)
