@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 34" width="600" height="34" role="img" aria-labelledby="t d">
+<title id="t">~/aditya/links.json</title>
+<desc id="d">Section: ~/aditya/links.json</desc>
+<style>
+    text{font-family:ui-monospace, 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace;fill:#121212}
+    .m{fill:#525252} .f{fill:#9e9e9e} .b{font-weight:700} .inv{fill:#f5f5f5}
+    .hair{stroke:#d4d4d4;stroke-width:1;fill:none}
+    .strong{stroke:#a8a8a8;stroke-width:1;fill:none}
+    .ln{stroke:#121212;stroke-width:1.25;fill:none}
+    .sol{fill:#121212;stroke:#121212;stroke-width:1.25}
+    .g :is(circle,rect,polygon,polyline,line,path){stroke:#121212;stroke-width:1.25;fill:none;vector-effect:non-scaling-stroke}
+    .g .solid{fill:#121212} .g .dash{stroke-dasharray:3 3}
+    .flow{stroke:#121212;stroke-width:2.5;stroke-linecap:round;stroke-dasharray:0.1 22;fill:none;opacity:.85;animation:flow 2.4s linear infinite}
+    .cursor{fill:#121212;animation:blink 1.1s steps(1) infinite}
+    @keyframes flow{to{stroke-dashoffset:-22.1}}
+    @keyframes blink{50%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){.flow{animation:none;display:none}.cursor{animation:none}}
+</style>
+<text x="0" y="24" font-size="17"><tspan class="m">~/aditya/</tspan><tspan class="b">links.json</tspan></text>
+<text x="600" y="24" font-size="12" text-anchor="end" class="f">[json]</text>
+</svg>

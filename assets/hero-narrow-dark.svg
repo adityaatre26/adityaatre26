@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 400" width="440" height="400" role="img" aria-labelledby="t d">
+<title id="t">Aditya Atre: backend / systems engineer, in the making</title>
+<desc id="d">A Neovim window: Aditya Atre, backend and systems engineer in the making, intern at Assent, CS at PCCOE Pune, building a rate limiter in Go (in progress), above a small service graph.</desc>
+<style>
+    text{font-family:ui-monospace, 'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace;fill:#e8e8e8}
+    .m{fill:#a3a3a3} .f{fill:#6b6b6b} .b{font-weight:700} .inv{fill:#0f0f0f}
+    .hair{stroke:#2a2a2a;stroke-width:1;fill:none}
+    .strong{stroke:#4d4d4d;stroke-width:1;fill:none}
+    .ln{stroke:#e8e8e8;stroke-width:1.25;fill:none}
+    .sol{fill:#e8e8e8;stroke:#e8e8e8;stroke-width:1.25}
+    .g :is(circle,rect,polygon,polyline,line,path){stroke:#e8e8e8;stroke-width:1.25;fill:none;vector-effect:non-scaling-stroke}
+    .g .solid{fill:#e8e8e8} .g .dash{stroke-dasharray:3 3}
+    .flow{stroke:#e8e8e8;stroke-width:2.5;stroke-linecap:round;stroke-dasharray:0.1 22;fill:none;opacity:.85;animation:flow 2.4s linear infinite}
+    .cursor{fill:#e8e8e8;animation:blink 1.1s steps(1) infinite}
+    @keyframes flow{to{stroke-dashoffset:-22.1}}
+    @keyframes blink{50%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){.flow{animation:none;display:none}.cursor{animation:none}}
+</style>
+<rect x="0.5" y="0.5" width="439" height="399" fill="#0f0f0f" class="hair"/>
+<rect x="0" y="0" width="440" height="34" fill="#171717"/><line x1="0" y1="34.5" x2="440" y2="34.5" class="hair"/><rect x="0" y="0" width="116.66" height="34" fill="#e8e8e8"/><text x="14" y="22" font-size="13" class="inv b">1 README.md</text><text x="130.66" y="22" font-size="13" class="m">2 work/</text><line x1="201.57999999999998" y1="0" x2="201.57999999999998" y2="34" class="hair"/><text x="215.07999999999998" y="22" font-size="13" class="m">3 links.json</text><line x1="326.29999999999995" y1="0" x2="326.29999999999995" y2="34" class="hair"/>
+<line x1="38" y1="35" x2="38" y2="370" class="hair"/>
+<rect x="38" y="40" width="401" height="32" fill="#171717"/>
+<text x="29" y="66" font-size="11" text-anchor="end" class="b">1</text><text x="29" y="86" font-size="11" text-anchor="end" class="f">1</text><text x="29" y="110" font-size="11" text-anchor="end" class="f">2</text><text x="29" y="134" font-size="11" text-anchor="end" class="f">3</text><text x="29" y="158" font-size="11" text-anchor="end" class="f">4</text><text x="29" y="182" font-size="11" text-anchor="end" class="f">5</text>
+<text x="50" y="68" font-size="28" class="b" textLength="184.79999999999998" lengthAdjust="spacing">Aditya Atre</text>
+<rect x="240.79999999999998" y="45" width="14" height="28" class="cursor"/>
+<text x="50" y="110" font-size="15">backend / systems engineer,</text>
+<text x="50" y="134" font-size="15">in the making</text>
+<text x="50" y="158" font-size="13" class="m">intern @ assent, cs @ pccoe pune</text>
+<text x="50" y="182" font-size="13" class="m"><tspan class="f">&gt;</tspan> rate limiter in go</text>
+<rect x="221.7" y="168.5" width="110.42999999999999" height="19" class="strong" stroke-dasharray="3 2"/><circle cx="233.2" cy="178" r="4" class="ln"/><path d="M233.2 174A4 4 0 0 1 233.2 182Z" class="sol"/><text x="243.2" y="182" font-size="11.5">in progress</text>
+<line x1="38" y1="204.5" x2="440" y2="204.5" class="hair"/>
+<path d="M62.4 285.2L137.3 285.2" class="strong"/><path d="M174.7 285.2L274.8 249.2" class="strong"/><path d="M174.7 285.2L274.8 285.2" class="strong"/><path d="M174.7 285.2L274.8 321.2" class="strong"/><path d="M296.4 249.2L379.9 267.2" class="strong"/><path d="M296.4 285.2L379.9 267.2" class="strong"/><path d="M296.4 285.2L379.9 303.2" class="strong"/><path d="M296.4 321.2L379.9 303.2" class="strong"/><path d="M62.4 285.2L137.3 285.2" class="flow" style="animation-delay:-0.00s"/><path d="M174.7 285.2L274.8 249.2" class="flow" style="animation-delay:-0.37s"/><path d="M174.7 285.2L274.8 285.2" class="flow" style="animation-delay:-0.74s"/><path d="M174.7 285.2L274.8 321.2" class="flow" style="animation-delay:-1.11s"/><path d="M296.4 249.2L379.9 267.2" class="flow" style="animation-delay:-1.48s"/><path d="M296.4 285.2L379.9 267.2" class="flow" style="animation-delay:-1.85s"/><path d="M296.4 285.2L379.9 303.2" class="flow" style="animation-delay:-2.22s"/><path d="M296.4 321.2L379.9 303.2" class="flow" style="animation-delay:-2.59s"/><circle cx="62.4" cy="285.2" r="4" class="sol"/><circle cx="156" cy="285.2" r="28.8" class="hair" stroke-dasharray="1 3"/><circle cx="156" cy="256.4" r="2.4" class="sol"/><circle cx="176.4" cy="264.8" r="2.4" class="sol"/><circle cx="184.8" cy="285.2" r="2.4" class="sol"/><circle cx="176.4" cy="305.6" r="2.4" class="sol"/><circle cx="156" cy="314" r="2.4" class="sol"/><circle cx="135.6" cy="305.6" r="2.4" class="ln"/><circle cx="127.2" cy="285.2" r="2.4" class="ln"/><circle cx="135.6" cy="264.8" r="2.4" class="ln"/><polygon points="172.2,294.6 156,303.9 139.8,294.6 139.8,275.8 156,266.5 172.2,275.8" class="ln"/><polygon points="162.2,288.8 156,292.4 149.8,288.8 149.8,281.6 156,278 162.2,281.6" class="sol"/><rect x="274.8" y="238.4" width="21.6" height="21.6" class="ln"/><rect x="282.4" y="246" width="6.5" height="6.5" class="sol"/><rect x="274.8" y="274.4" width="21.6" height="21.6" class="ln"/><rect x="282.4" y="282" width="6.5" height="6.5" class="sol"/><rect x="274.8" y="310.4" width="21.6" height="21.6" class="ln"/><rect x="282.4" y="318" width="6.5" height="6.5" class="sol"/><circle cx="386.4" cy="267.2" r="6.5" class="ln"/><circle cx="386.4" cy="267.2" r="2.2" class="sol"/><circle cx="386.4" cy="303.2" r="6.5" class="ln"/><circle cx="386.4" cy="303.2" r="2.2" class="sol"/>
+<rect x="0" y="370" width="440" height="30" fill="#171717"/><line x1="0" y1="369.5" x2="440" y2="369.5" class="hair"/><rect x="0" y="370" width="72.64" height="30" fill="#e8e8e8"/><text x="36.32" y="390" font-size="12" text-anchor="middle" class="inv b" letter-spacing="1">NORMAL</text><text x="86.64" y="390" font-size="12" class="m">git:main</text><text x="164.16" y="390" font-size="12" class="b">README.md</text><text x="424" y="390" font-size="12" text-anchor="end" class="m">Top</text>
+</svg>
